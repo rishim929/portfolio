@@ -1,0 +1,9 @@
+{
+  "name": "rishim-sapkota-portfolio",
+  "version": "1.0.0",
+  "description": "Portfolio site — static files and serverless functions examples",
+  "scripts": {},
+  "dependencies": {
+    "nodemailer": "^6.9.3"
+  }
+}

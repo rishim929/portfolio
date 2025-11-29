@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="en">
+    <link rel="stylesheet" href="style.css">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Your Name — Portfolio</title>
+  <meta name="description" content="Personal portfolio showcasing projects, skills and contact information.">
+  <!-- remove inline styles so external style.css controls theme and layout -->
+</head>
+<body class="dark-mode">
+  <div class="container">
+    <header>
+      <div class="logo">
+        <div class="mark">
+      <img src="images/WhatsApp Image 2025-11-15 at 21.17.43_917263e4.jpg" alt="Profile" style="width: 60px; height: 60px;">
+
+        </div>
+        <span>Rishim Sapkota </span>
+      </div>
+      <nav>
+        <a href="#work">Work</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+        <!-- theme toggle (type=button to avoid accidental form submit) -->
+        <button id="theme-toggle" type="button" class="btn ghost" aria-pressed="false" aria-label="Toggle theme">🌙 <span id="theme-label" style="margin-left:6px">Dark</span></button>
+        <!-- small visible status for debugging theme state -->
+        <span id="theme-status" style="margin-left:10px;font-size:13px;color:var(--muted)"></span>
+      </nav> 
+    </header>
+
+    <section class="hero">
+      <div class="intro">
+        <h1>Hi, I'm Rishim sapkota </h1>
+        <p>Full-stack developer and designer passionate about creating beautiful, functional web experiences.</p>
+        <div class="cta">
+          <button class="btn">View My Work</button>
+          <button class="btn ghost">Download Resume</button>
+        </div>
+      </div>
+      <div class="profile-card">
+          <img src="images/WhatsApp Image 2025-11-15 at 21.17.43_917263e4.jpg" alt="Profile">
+        <div class="meta">
+          <span> Nepal</span>
+          <span> Open to work</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="work" >
+      <h2 class="section-title">Featured Work</h2>
+      <div class="grid">
+        <div class="card" data-live="https://example.com/project-one" role="link" tabindex="0" aria-label="Open Project One in the same tab">
+          <h3>Project One</h3>
+          <p>A modern web application built with React and Node.js</p>
+        </div>
+        <div class="card" data-live="https://example.com/project-two" role="link" tabindex="0" aria-label="Open Project Two in the same tab">
+          <h3>Project Two</h3>
+          <p>Full-stack e-commerce platform with payment integration</p>
+        </div>
+        <div class="card" data-live="https://example.com/project-three" role="link" tabindex="0" aria-label="Open Project Three in the same tab">
+          <h3>Project Three</h3>
+          <p>Real-time collaboration tool with WebSocket support</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="gallery">
+      <h2 class="section-title">Image Slider</h2>
+
+      <div class="slider" aria-roledescription="carousel" aria-label="Project screenshots slider">
+        <div class="slider-track">
+          <div class="slide" data-index="0">
+            <img src="images/WhatsApp Image 2025-11-15 at 21.17.43_917263e4.jpg" alt="Slide 1: profile photo">
+            <div class="slide-caption">Slide 1 — profile</div>
+          </div>
+          <div class="slide" data-index="1">
+            <img src="images/profile.svg" alt="Slide 2: logo vector">
+            <div class="slide-caption">Slide 2 — logo</div>
+          </div>
+          <div class="slide" data-index="2">
+            <img src="https://images.unsplash.com/photo-1506765515384-028b60a970df?w=1200&q=60&auto=format&fit=crop" alt="Slide 3 — landscape"/>
+            <div class="slide-caption">Slide 3 — landscape</div>
+          </div>
+          <div class="slide" data-index="3">
+            <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=1200&q=60&auto=format&fit=crop" alt="Slide 4 — workspace"/>
+            <div class="slide-caption">Slide 4 — workspace</div>
+          </div>
+        </div>
+
+        <button class="slider-btn prev" aria-label="Previous slide">‹</button>
+        <button class="slider-btn next" aria-label="Next slide">›</button>
+
+        <div class="slider-dots" role="tablist" aria-label="Slide navigation"></div>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2 class="section-title">Skills</h2>
+
+      <!-- Skill progress bars: each .skill-item contains a label and a progress bar.
+           Bars are animated from 0% to the target width using JavaScript when visible. -->
+      <div class="skills-grid">
+        <div class="skill-item" data-percent="92">
+          <div class="skill-row">
+            <span class="skill-name">HTML / CSS</span>
+            <span class="skill-percent">92%</span>
+          </div>
+          <div class="skill-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+            <div class="skill-fill" style="width:0%" data-target="92"></div>
+          </div>
+        </div>
+
+        <div class="skill-item" data-percent="88">
+          <div class="skill-row">
+            <span class="skill-name">JavaScript</span>
+            <span class="skill-percent">88%</span>
+          </div>
+          <div class="skill-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+            <div class="skill-fill" style="width:0%" data-target="88"></div>
+          </div>
+        </div>
+
+        <div class="skill-item" data-percent="84">
+          <div class="skill-row">
+            <span class="skill-name">React</span>
+            <span class="skill-percent">84%</span>
+          </div>
+          <div class="skill-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+            <div class="skill-fill" style="width:0%" data-target="84"></div>
+          </div>
+        </div>
+
+        <div class="skill-item" data-percent="80">
+          <div class="skill-row">
+            <span class="skill-name">Node.js</span>
+            <span class="skill-percent">80%</span>
+          </div>
+          <div class="skill-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+            <div class="skill-fill" style="width:0%" data-target="80"></div>
+          </div>
+        </div>
+
+        <div class="skill-item" data-percent="76">
+          <div class="skill-row">
+            <span class="skill-name">TypeScript</span>
+            <span class="skill-percent">76%</span>
+          </div>
+          <div class="skill-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+            <div class="skill-fill" style="width:0%" data-target="76"></div>
+          </div>
+        </div>
+
+        <div class="skill-item" data-percent="70">
+          <div class="skill-row">
+            <span class="skill-name">Databases</span>
+            <span class="skill-percent">70%</span>
+          </div>
+          <div class="skill-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+            <div class="skill-fill" style="width:0%" data-target="70"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="media">
+      <h2 class="section-title">Media — Video, Audio & Canvas</h2>
+
+      <div class="media-grid">
+        <div class="media-card">
+          <label class="media-label">Sample Video</label>
+          <video controls width="100%" preload="metadata" aria-label="Sample demonstration video">
+            <source src="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+          </video>
+        </div>
+
+        <div class="media-card">
+          <label class="media-label">Sample Audio</label>
+          <audio id="sample-audio" controls preload="none" aria-label="Sample audio">
+            <source src="https://interactive-examples.mdn.mozilla.net/media/examples/t-rex-roar.mp3" type="audio/mpeg">
+            Your browser does not support the audio element.
+          </audio>
+        </div>
+
+        <div class="media-card">
+          <label class="media-label">Canvas — simple drawing</label>
+          <canvas id="art-canvas" width="640" height="240" role="img" aria-label="Canvas drawing for illustration"></canvas>
+          <div class="muted" style="margin-top:8px;font-size:13px">Canvas is drawn using a small JavaScript snippet.</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2 class="section-title">Get in Touch</h2>
+      <p>Feel free to reach out for collaborations or just a friendly hello! Fill the form below — I'll get back to you as soon as I can.</p>
+
+      <!-- Contact form (client-side validation + localStorage) -->
+      <!--
+        OPTIONAL: automatic email delivery
+
+        This project is static and does not include a server. To forward contact form submissions to
+        your email (e.g. rishimsapkota@gmail.com) automatically from the browser you can use a
+        third-party service such as EmailJS or Formspree.
+
+        Example (EmailJS):
+        1) Sign up at https://www.emailjs.com/ and create a service + template
+        2) Add the EmailJS SDK to your page (replace YOUR_USER_ID):
+           <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+        3) Provide a small config before the main script runs (example):
+           <script>
+             window.__EMAIL_CONFIG__ = {
+               emailjs: {
+                 userId: 'YOUR_EMAILJS_USER_ID',
+                 serviceId: 'YOUR_EMAILJS_SERVICE_ID',
+                 templateId: 'YOUR_TEMPLATE_ID',
+                 toEmail: 'rishimsapkota@gmail.com'
+               }
+             };
+           </script>
+
+        Example (Formspree):
+        1) Sign up at https://formspree.io and create a form endpoint URL
+        2) Configure: window.__EMAIL_CONFIG__ = { formspree: { endpoint: 'https://formspree.io/f/YOUR_ID' } }
+
+        The repo includes placeholder logic: the form will still work (store locally) even when
+        no provider is configured. Do NOT commit secret API keys to a public repo; store them
+        server-side or behind environment variables for production.
+      -->
+      <form id="contact-form" class="contact-form" novalidate>
+        <div class="form-row">
+          <label for="name">Name</label>
+          <input id="name" name="name" type="text" placeholder="Your name" required aria-required="true" />
+          <div class="input-error" id="name-error" aria-live="polite"></div>
+        </div>
+
+        <div class="form-row">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" placeholder="you@domain.com" required aria-required="true" />
+          <div class="input-error" id="email-error" aria-live="polite"></div>
+        </div>
+
+        <div class="form-row">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" placeholder="Tell me about your project or say hi" required aria-required="true"></textarea>
+          <div class="input-error" id="message-error" aria-live="polite"></div>
+        </div>
+
+        <div class="form-actions">
+          <button type="submit" class="btn">Send Message</button>
+        </div>
+        <!-- form feedback (status messages shown here, updated by JS) -->
+        <div id="form-feedback" role="status" aria-live="polite" style="margin-top:12px;min-height:22px"></div>
+      </form>
+    </section>
+  </div>
+</body>
+  <script src="script.js" defer></script>
+</html>
